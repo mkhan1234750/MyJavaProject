@@ -4,47 +4,26 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
+        // && = AND, needs all conditions to be true
+        // || = OR, only needs one true condition
+        // ! = NOT, opposites
 
-        double num1;
-        double num2;
-        char operator;
-        double result = 0;
-        boolean validOperation = true;
+        double temp = -10;
+        boolean isSunny = false;
 
-        System.out.print("Enter the first number: ");
-        num1 = scanner.nextDouble();
 
-        System.out.println("Enter an operator (+, -, *, /, ^): ");
-        operator = scanner.next().charAt(0);
 
-        System.out.print("Enter the second number: ");
-        num2 = scanner.nextDouble();
-
-        switch(operator){
-            case '+' -> result = num1 + num2;
-            case '-' -> result = num1 - num2;
-            case '*' -> result = num1 * num2;
-            case '/' -> {
-                if (num2 == 0){
-                    System.out.println("Cannot divide by 0");
-                    validOperation = false;
-                }
-                else {
-                    result = num1 / num2;
-                }
-            }
-            case '^' -> result = Math.pow(num1, num2);
-            default -> {
-                System.out.println("Invalid operator");
-                validOperation = false;
-            }
+        if(temp <= 30 && temp >= 0 && isSunny){
+            System.out.println("The weather is GOOD 👍");
+            System.out.println("It is sunny outside");
+        }
+        else if(temp <= 30 && temp >= 0 && !isSunny){
+            System.out.println("The weather is rubbish");
+            System.out.println("It is cloudy outside");
+        }
+        else if(temp >= 30 || temp < 0){
+            System.out.println("The weather is BAD");
         }
 
-        if (validOperation){
-            System.out.println(result);
-        }
-
-        scanner.close();
     }
 }
