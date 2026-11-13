@@ -4,26 +4,19 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // && = AND, needs all conditions to be true
-        // || = OR, only needs one true condition
-        // ! = NOT, opposites
+        // while loop = repeat some code forever; WHILE some condition remains true.
 
-        double temp = -10;
-        boolean isSunny = false;
+        Scanner scanner = new Scanner(System.in);
 
+        String name = "";
 
-
-        if(temp <= 30 && temp >= 0 && isSunny){
-            System.out.println("The weather is GOOD 👍");
-            System.out.println("It is sunny outside");
+        while (name.isEmpty()){
+            System.out.print("Enter your name: ");
+            name = scanner.nextLine();
         }
-        else if(temp <= 30 && temp >= 0 && !isSunny){
-            System.out.println("The weather is rubbish");
-            System.out.println("It is cloudy outside");
-        }
-        else if(temp >= 30 || temp < 0){
-            System.out.println("The weather is BAD");
-        }
+        System.out.printf("Hello %s", name);
+
+        scanner.close();
 
     }
 }
