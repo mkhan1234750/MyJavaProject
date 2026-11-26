@@ -7,9 +7,16 @@ public class Main {
 
         // FOR LOOP = execute some code for a CERTAIN amount of times
 
-        for(int i = 0; i < 10; i+=2){          // Initilize i, set a condition I must be in order to be true, then increment.
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter how many times you want to loop: ");
+        int max = scanner.nextInt();
+
+        for ( int i = 0; i <= max; i++){
             System.out.println(i);
         }
+
+        scanner.close();
 
     }
 }
