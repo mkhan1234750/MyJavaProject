@@ -1,20 +1,17 @@
-import java.util.Random;
-import java.util.Scanner;
-
 public class Main {
 
     public static void main(String[] args) throws InterruptedException {
 
-        // break = break out of a loop (STOP)
-        // continue = skip current iteration of a loop (SKIP)
+        // Nested loop = A loop inside another loop
+        //               Used often with Matrices or DS&A
 
-        for (int i = 0; i < 10; i++) {
 
-            if (i == 5) {
-                continue;
+        // This is a matrix.
+        for ( int i = 1 ; i <= 5 ; i++) {
+            for( int j = 1 ; j <= 9 ; j++ ) {
+                System.out.print(j + " ");
             }
-
-            System.out.print(i + " ");
+            System.out.println();
         }
 
     }
