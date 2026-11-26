@@ -3,20 +3,21 @@ import java.util.Scanner;
 
 public class Main {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws InterruptedException {
 
         // FOR LOOP = execute some code for a CERTAIN amount of times
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Enter how many times you want to loop: ");
-        int max = scanner.nextInt();
+        System.out.print("How many secnods do u want: ");
+        int start = scanner.nextInt();
 
-        for ( int i = 0; i <= max; i++){
+        System.out.println("Starting countdown...");
+        for (int i = start; i > 0; i--){
             System.out.println(i);
+            Thread.sleep(1000);
         }
 
-        scanner.close();
-
+        System.out.println("MISSION FAILED. BETTER LUCK NEXT TIME.");
     }
 }
