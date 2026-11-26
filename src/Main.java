@@ -5,19 +5,17 @@ public class Main {
 
     public static void main(String[] args) throws InterruptedException {
 
-        // FOR LOOP = execute some code for a CERTAIN amount of times
+        // break = break out of a loop (STOP)
+        // continue = skip current iteration of a loop (SKIP)
 
-        Scanner scanner = new Scanner(System.in);
+        for (int i = 0; i < 10; i++) {
 
-        System.out.print("How many secnods do u want: ");
-        int start = scanner.nextInt();
+            if (i == 5) {
+                continue;
+            }
 
-        System.out.println("Starting countdown...");
-        for (int i = start; i > 0; i--){
-            System.out.println(i);
-            Thread.sleep(1000);
+            System.out.print(i + " ");
         }
 
-        System.out.println("MISSION FAILED. BETTER LUCK NEXT TIME.");
     }
 }
